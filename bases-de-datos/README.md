@@ -1,6 +1,6 @@
 # 🗃️ Bases de Dades
 
-- **Docente:** [Nombre del docente]
+- **Docente:** [Sergio]
 - **Curso:** 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM), 2026/2027
 
 ## Descripción
