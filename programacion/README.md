@@ -1,32 +1,28 @@
-# 💻 Programación
+# 💻 Programació
 
-**Docente:** [Raul]  
-**Curso:** 1.º de DAM
+- **Docente:** [Raul]
+- **Curso:** 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM), 2026/2027
 
 ## Descripción
 
-En este módulo aprendemos a programar en Java. Trabajamos con variables,
-bucles y arrays.
+Aprendemos a resolver problemas con Java. Usamos condicionales para tomar decisiones, bucles para repetir acciones y arrays para guardar varios valores. Un ejemplo es recorrer un array de notas para calcular la media del grupo.
 
-## Ejemplo de comandos de la tarea
+## Ejemplo de la tarea · Markdownify
 
-Para clonar y ejecutar la aplicación Markdownify se utilizan
-[Git](https://git-scm.com/) y [Node.js](https://nodejs.org/), que incluye npm.
+Para probar el editor Markdownify se necesitan [Git](https://git-scm.com/) y [Node.js](https://nodejs.org/), que incluye [npm](https://www.npmjs.com/). Estos son los comandos del ejemplo de la tarea:
 
 ```bash
-# Clonar el repositorio
+# Descargar Markdownify
 git clone https://github.com/amitmerchant1990/electron-markdownify
 
-# Entrar en la carpeta del proyecto
+# Entrar en su carpeta
 cd electron-markdownify
 
-# Instalar las dependencias
+# Instalar las dependencias del editor
 npm install
 
-# Iniciar la aplicación
+# Iniciar Markdownify
 npm start
 ```
 
-> **Nota del ejemplo:** Si utilizas Bash de Linux en Windows, puedes
-> consultar la guía enlazada en el README de Markdownify o usar `node`
-> desde el símbolo del sistema de Windows.
+[← Volver a la portada del curso](../README.md)
