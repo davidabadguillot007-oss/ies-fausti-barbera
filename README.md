@@ -29,9 +29,16 @@ Hecho David y Juan
 ## 👩‍🏫 Docentes
 
   **Programación** — [Raul]
+  
   **Bases de Datos** — [Sergio]
+  
   **Sistemas Informáticos** — [Borja]
+  
   **Proyecto Intermodular** — [Oscar]
+  
   **Ingles Profesional** — [Jorge]
+  
   **Lenguaje de marcas** — [Pilar]
+  
   **Entornos de desarrollo** — [Sergio]
+  
