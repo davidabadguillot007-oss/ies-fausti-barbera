@@ -25,6 +25,4 @@ npm install
 npm start
 ```
 
-> **Nota para Windows:** Si utilizas Bash en Windows, consulta la guía enlazada en las [instrucciones de Markdownify](https://github.com/amitmerchant1990/electron-markdownify#how-to-use). El ejemplo también propone usar `node` desde el símbolo del sistema.
-
 [← Volver a la portada del curso](../README.md)
