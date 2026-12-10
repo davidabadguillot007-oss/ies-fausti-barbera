@@ -4,7 +4,7 @@
 
 ##  Sobre este repositorio
 
-Hecho David y Juan
+Hecho por David y Juan
 
 **1.º de Desarrollo de Aplicaciones Multiplataforma (DAM)**.
 
